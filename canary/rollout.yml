@@ -38,8 +38,8 @@ spec:
       - setWeight: 20
       - pause: {}                # pausa manual: validas y haces promote
       - setWeight: 40
-      - pause: {duration: 60s}
+      - pause: {duration: 2m}
       - setWeight: 60
-      - pause: {duration: 60s}
+      - pause: {duration: 2m}
       - setWeight: 80
-      - pause: {duration: 60s}
+      - pause: {duration: 2m}
