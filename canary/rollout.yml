@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: demo-fastapi
-        image: demo-fastapi:v3          # v2 
+        image: demo-fastapi:v2          # v2 
         imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 8000
