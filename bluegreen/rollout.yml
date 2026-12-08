@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: demo-fastapi
-        image: demo-fastapi:v2          # Blue. Para lanzar Green cambias a v2
+        image: demo-fastapi:v1          # Blue. Para lanzar Green cambias a v2
         imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 8000
